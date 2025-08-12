@@ -25,6 +25,6 @@ public class TaskTen {
                  scanner.nextLine();
                  continue;
               }
-             }
+         }
       }
 }
